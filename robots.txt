@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dense66.xyz/sitemap.xml
